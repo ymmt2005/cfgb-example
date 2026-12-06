@@ -74,6 +74,13 @@ ID, and provenance provider are optional diagnostics. A dirty checkout, an edit
 to site bytes after the build, and a difference between those diagnostics and
 the current invocation stay successful. The manifest carries no configuration,
 input, or output hashes.
+
+`expectedMarkdownIndex` describes the editor index produced alongside the
+manifest. Source keys are repository-relative. The entry maps a source file to
+its canonical route and media prefix. The public `site/` tree excludes the
+index. This fixture describes the shared pipeline change tracked in
+[CFGB #23](https://github.com/ymmt2005/cfgb/issues/23).
+
 A case's optional `productionBranch` sets `deploy.productionBranch`. Omission
 means `main`. `branch` is the current invocation's branch. It may differ from a
 branch recorded in the artifact. Custom-branch cases verify deploy accepts only
