@@ -6,7 +6,17 @@
       "command": "build --out dist",
       "expectedUploadCalls": 0,
       "expectedSourceFilesAdded": [],
-      "expectedExit": 0
+      "expectedExit": 0,
+      "expectedMarkdownIndex": {
+        "artifactPath": "markdown-index.json",
+        "schemaVersion": 1,
+        "contentRoot": "src/content",
+        "keysRelativeToRepository": true,
+        "sampleSource": "src/content/posts/2026/2026-09-20-markdown-showcase/ja.md",
+        "sampleRoute": "/ja/posts/markdown-showcase/",
+        "sampleMediaPrefix": "/media/2026/2026-09-20-markdown-showcase/",
+        "outsidePublicSite": true
+      }
     },
     {
       "id": "deploy-same-artifact",
