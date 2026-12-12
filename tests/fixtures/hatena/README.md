@@ -2,7 +2,10 @@
 
 All identifiers, origins and source entries are fictional. Reserved `.invalid`
 hosts must be served by a fake transport; do not make real DNS/HTTP requests.
-`input/responses.json` maps paginated Atom request URLs to responses.
+`input/responses.json` maps paginated Atom request URLs to responses. CFGB's
+`TestExampleHatenaInventory` replays these pages through `cfgb import hatena
+inventory` and checks each recorded entry's ID, locale, draft value and content
+type, so update that test with any change to the pages.
 
 The first Japanese article links forward to the later Japanese article. The
 English article is an explicitly approved translation pair and shares the same
