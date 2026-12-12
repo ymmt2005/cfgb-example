@@ -14,7 +14,9 @@ review entries with `expected/review-report.json`.
 The first Japanese article links forward to the later Japanese article. The
 English article is an explicitly approved translation pair and shares the same
 asset bytes. Another entry uses raw HTML, another Hatena syntax, and a synthetic
-draft must be excluded. The latter three have no publishable expected output.
+draft must be excluded. The HTML and Hatena-syntax entries are planned and
+applied with conversion review findings, but have no expected output; the draft
+is never planned.
 
 Migration makes no model calls and needs no AI credentials. Repeated pairing
 candidate reports use deterministic heuristics on the same snapshot; only
@@ -27,8 +29,10 @@ contains three expected Markdown variants, per-variant provenance, one shared
 asset named by its content hash and a complete manifest. The summaries are supplied fixture values, not
 actual AI responses. Paths are outside normal `src/content` discovery.
 
-`cases.json` supplies restart/conflict scenarios for the future importer harness.
-No importer implementation or live credentials are included.
+`cases.json` lists the restart/conflict scenarios. CFGB's
+`TestExampleHatenaApply` replays them through `plan` and `apply` and compares
+the applied tree with `expected/site/` and each conflict report with
+`expected/conflicts/`. No live credentials are included.
 
 The manifest records successful applications only and has no `status` field.
 Its source/target hashes are a pair from the last successful apply. Conflicts
