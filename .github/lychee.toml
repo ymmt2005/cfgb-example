@@ -1,4 +1,4 @@
-# Generated HTML is the input; negative Markdown fixtures are not scanned.
+# Generated HTML is the input.
 include_fragments = "anchor-only"
 index_files = ["index.html"]
 max_concurrency = 4
