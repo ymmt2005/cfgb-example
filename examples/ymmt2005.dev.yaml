@@ -25,9 +25,3 @@ deploy:
   productionBranch: main
 security:
   previewAccess: true
-hatena:
-  blogs:
-  - url: https://ymmt.hatenablog.com
-    locale: ja
-  - url: https://ymmt2005.hatenablog.com
-    locale: en
