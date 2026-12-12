@@ -70,7 +70,7 @@
       "expected": "E_CONFLICT; preserve existing file",
       "expectedReport": "expected/conflicts/unowned-target.json",
       "expectedManifestEntryCreated": false,
-      "expectedSidecarsUnchanged": true,
+      "expectedSidecarRecordCreated": false,
       "expectedModelCalls": 0
     },
     {

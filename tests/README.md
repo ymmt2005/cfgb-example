@@ -50,13 +50,14 @@ exit 2. The configuration schema is an optional standalone/editor aid.
 
 AI lifecycle records carry complete title/body/summary and sidecar hashes; a fake
 provider should be invoked only for `generate` cases, and never for protected/no-op
-cases. Migration cases describe sequential runs with source and local edits.
-Implement those against a fake Atom/asset server before using live credentials.
-Hatena `input/conflict-inputs.json` supplies exact observed/proposed bytes and a
-prior successful entry where present. Expected conflict reports are validated
-against CFGB's separate conflict Schema. `proposedTarget` is synthetic plan output,
-not proof of importer conversion. Conflicts preserve target, sidecars and the
-last-applied manifest pair, and never create ownership of an unowned target.
+cases. Migration cases describe sequential runs with source and local edits;
+CFGB runs them with a fake Atom/asset transport and no live credentials (see
+`fixtures/hatena/README.md`). Hatena `input/conflict-inputs.json` supplies exact
+observed/proposed bytes and a prior successful entry where present.
+`proposedTarget` is the exact target `plan` proposes for the edited source, and
+CFGB compares each conflict report it produces with the expected one. Conflicts
+preserve the target, its sidecar record and the last-applied manifest pair, and
+never create ownership of an unowned target.
 Migration cases require zero model calls even with all AI credentials absent.
 Pair candidates use deterministic snapshot heuristics; only approved explicit
 decisions form translation groups. Summary generation is a later authoring step.

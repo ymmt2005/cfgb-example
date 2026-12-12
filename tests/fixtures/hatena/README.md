@@ -26,13 +26,18 @@ decisions in `decisions/entries.yaml`.
 `decisions/` contains the reviewed decision files `plan` reads: pairs, category
 mappings, entry slugs and summaries, and image ownership. `expected/site/`
 contains three expected Markdown variants, per-variant provenance, one shared
-asset named by its content hash and a complete manifest. The summaries are supplied fixture values, not
-actual AI responses. Paths are outside normal `src/content` discovery.
+asset named by its content hash and the manifest entries of those variants; apply
+also records the HTML and Hatena-syntax entries. The summaries are supplied
+fixture values, not actual AI responses. Paths are outside normal `src/content` discovery.
 
-`cases.json` lists the restart/conflict scenarios. CFGB's
-`TestExampleHatenaApply` replays them through `plan` and `apply` and compares
+`cases.json` describes the migration scenarios; no test reads it. CFGB's
+`TestExampleHatenaApply` runs the initial import and an identical rerun, manual
+and upstream edits, an occupied target and an interrupted apply through `plan`
+and `apply`, with the exact bytes of `input/conflict-inputs.json`, and compares
 the applied tree with `expected/site/` and each conflict report with
-`expected/conflicts/`. No live credentials are included.
+`expected/conflicts/`. `TestExampleHatenaPlan` covers the forward fragment link.
+Deterministic pairing without approved decisions is tested by CFGB's unit
+tests, not on this corpus. No live credentials are included.
 
 The manifest records successful applications only and has no `status` field.
 Its source/target hashes are a pair from the last successful apply. Conflicts
