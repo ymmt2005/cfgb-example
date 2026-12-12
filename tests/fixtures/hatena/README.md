@@ -14,7 +14,9 @@ review entries with `expected/review-report.json`.
 The first Japanese article links forward to the later Japanese article. The
 English article is an explicitly approved translation pair and shares the same
 asset bytes. Another entry uses raw HTML, another Hatena syntax, and a synthetic
-draft must be excluded. The latter three have no publishable expected output.
+draft must be excluded. The HTML and Hatena-syntax entries are planned and
+applied with conversion review findings, but have no expected output; the draft
+is never planned.
 
 Migration makes no model calls and needs no AI credentials. Repeated pairing
 candidate reports use deterministic heuristics on the same snapshot; only
@@ -24,11 +26,18 @@ decisions in `decisions/entries.yaml`.
 `decisions/` contains the reviewed decision files `plan` reads: pairs, category
 mappings, entry slugs and summaries, and image ownership. `expected/site/`
 contains three expected Markdown variants, per-variant provenance, one shared
-asset named by its content hash and a complete manifest. The summaries are supplied fixture values, not
-actual AI responses. Paths are outside normal `src/content` discovery.
+asset named by its content hash and the manifest entries of those variants; apply
+also records the HTML and Hatena-syntax entries. The summaries are supplied
+fixture values, not actual AI responses. Paths are outside normal `src/content` discovery.
 
-`cases.json` supplies restart/conflict scenarios for the future importer harness.
-No importer implementation or live credentials are included.
+`cases.json` describes the migration scenarios; no test reads it. CFGB's
+`TestExampleHatenaApply` runs the initial import and an identical rerun, manual
+and upstream edits, an occupied target and an interrupted apply through `plan`
+and `apply`, with the exact bytes of `input/conflict-inputs.json`, and compares
+the applied tree with `expected/site/` and each conflict report with
+`expected/conflicts/`. `TestExampleHatenaPlan` covers the forward fragment link.
+Deterministic pairing without approved decisions is tested by CFGB's unit
+tests, not on this corpus. No live credentials are included.
 
 The manifest records successful applications only and has no `status` field.
 Its source/target hashes are a pair from the last successful apply. Conflicts

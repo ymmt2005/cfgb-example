@@ -10,7 +10,7 @@
       "expectedReport": "../expected/conflicts/unowned-target.json",
       "expectedManifestAction": "no-entry-created",
       "expectedTargetUnchanged": true,
-      "expectedSidecarsUnchanged": true
+      "expectedSidecarRecordCreated": false
     },
     {
       "id": "source-and-target-changed",
