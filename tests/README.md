@@ -35,7 +35,7 @@ The workflows build with CFGB's container image, pinned by release tag and
 digest. CFGB's release workflow builds that image from the release's verified
 binaries and tests it on each platform; domain diagnostics and exit status
 remain CLI expectations here. See
-[building in a container](https://github.com/ymmt2005/cfgb/blob/main/docs/hosting.md#building-in-a-container).
+[building in a container](https://github.com/ymmt2005/cfgb/blob/main/docs/building.md#building-in-a-container).
 
 ## Executed link checks
 
