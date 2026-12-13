@@ -72,7 +72,7 @@ repository settings.
 
 See [CFGB's documentation](https://github.com/ymmt2005/cfgb) for content syntax,
 CLI options and other hosting choices, including
-[building in a container](https://github.com/ymmt2005/cfgb/blob/main/docs/hosting.md#building-in-a-container).
+[building in a container](https://github.com/ymmt2005/cfgb/blob/main/docs/building.md#building-in-a-container).
 
 ## License
 
