@@ -4,7 +4,7 @@ slug: markdown-rendering-showcase
 publishedAt: '2026-09-21T10:00:00+09:00'
 topics:
 - software-engineering
-summary: A sample article for checking tables, alerts, footnotes, code filenames and line highlights, and Mermaid diagrams together. It also includes images, HTML, and internal links, so light and dark themes can be compared with the display when JavaScript is disabled.
+lead: A sample article for checking tables, alerts, footnotes, code filenames and line highlights, and Mermaid diagrams together. It also includes images, HTML, and internal links, so light and dark themes can be compared with the display when JavaScript is disabled.
 ---
 ## Code
 

@@ -4,7 +4,7 @@ slug: retries-and-events
 publishedAt: '2026-09-23T08:00:00+09:00'
 topics:
 - software-engineering
-summary: A fictional event-processing design separates delivery attempts from application effects. It uses idempotency keys, explicit retry decisions, and an audit trail to make duplicate deliveries easier to reason about.
+lead: A fictional event-processing design separates delivery attempts from application effects. It uses idempotency keys, explicit retry decisions, and an audit trail to make duplicate deliveries easier to reason about.
 ---
 ## Delivery and effects
 

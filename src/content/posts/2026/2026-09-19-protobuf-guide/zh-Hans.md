@@ -5,7 +5,7 @@ publishedAt: '2026-09-20T09:00:00+09:00'
 topics:
 - protobuf
 - oss
-summary: 从一个小型 Protocol Buffers 消息入手，识别字段编号并追踪类型引用。这个多语言示例使用共享的关系图，介绍修改模式时需要考虑的兼容性问题。
+lead: 从一个小型 Protocol Buffers 消息入手，识别字段编号并追踪类型引用。这个多语言示例使用共享的关系图，介绍修改模式时需要考虑的兼容性问题。
 ogImage: ./assets/schema.svg
 ---
 ## 从消息开始

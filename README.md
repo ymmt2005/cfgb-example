@@ -41,7 +41,7 @@ site branding in `cfgb.yaml`. Its checked-in public URL is the placeholder
 ## Run this example locally
 
 Install CFGB and its build prerequisites using the
-[CFGB installation guidance](https://github.com/ymmt2005/cfgb#build-a-site), then:
+[CFGB installation guidance](https://github.com/ymmt2005/cfgb#quick-start), then:
 
 ```sh
 git clone https://github.com/ymmt2005/cfgb-example.git

@@ -4,7 +4,7 @@ slug: markdown-rendering-showcase
 publishedAt: '2026-09-21T10:00:00+09:00'
 topics:
 - software-engineering
-summary: 这个示例在同一篇文章中检查表格、提示框、脚注、代码文件名、行高亮和 Mermaid 图。它还包含图片、HTML 和内部链接，可用于比较浅色、深色主题以及禁用 JavaScript 时的显示效果。
+lead: 这个示例在同一篇文章中检查表格、提示框、脚注、代码文件名、行高亮和 Mermaid 图。它还包含图片、HTML 和内部链接，可用于比较浅色、深色主题以及禁用 JavaScript 时的显示效果。
 ---
 ## 代码
 

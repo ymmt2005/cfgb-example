@@ -5,7 +5,7 @@ publishedAt: '2026-09-20T09:00:00+09:00'
 topics:
 - protobuf
 - oss
-summary: Read a small Protocol Buffers message, identify field numbers, and follow type references. This bilingual example uses a shared diagram to introduce compatibility checks when a schema changes.
+lead: Read a small Protocol Buffers message, identify field numbers, and follow type references. This bilingual example uses a shared diagram to introduce compatibility checks when a schema changes.
 ---
 ## Start with a message
 

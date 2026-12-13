@@ -27,7 +27,7 @@ jobs:
       - uses: ymmt2005/cfgb-action@856647e4d09de8a16a0f7b98dbf1e000b18279fd # v0.4.0
         id: cfgb
         with:
-          cfgb-version: v0.6.0
+          cfgb-version: v0.8.0
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: ${{ steps.cfgb.outputs.node-version }}
@@ -45,7 +45,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: ymmt2005/cfgb
-          ref: v0.6.0
+          ref: v0.8.0
           path: cfgb-link-tools
           sparse-checkout: scripts
       - uses: aquaproj/aqua-installer@96a9bc20066c5bf5e275b41019cfc165b25f4e2e

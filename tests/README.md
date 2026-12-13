@@ -24,11 +24,11 @@ is not fixed. `expected: []` requires no results, including mismatched topic/yea
 filters and queries found only in another language. Positive cases also cover
 combined filters and articles from different publication years.
 
-The complete article-only index and result title, summary, publication timestamp,
+The complete article-only index and result title, lead, publication timestamp,
 locale, topics and archive year are compared with source metadata. Search requests
 and result navigation must retain a static host's URL prefix. Run the checks in
 the CFGB checkout with `CFGB_REQUIRE_SEARCH=1` after installing its pinned browser
-test dependencies and Chromium; see [CFGB's renderer test instructions](https://github.com/ymmt2005/cfgb/blob/main/docs/implementation/renderer.md).
+test dependencies and Chromium; see [CFGB's development guide](https://github.com/ymmt2005/cfgb/blob/main/docs/development.md).
 No production validator or test harness is implemented in this content repository.
 
 `ymmt2005/cfgb-action` requires an exact version, selects the runner asset and
@@ -46,7 +46,7 @@ The repository's [Links workflow](../.github/workflows/links.yml) builds the
 current positive corpus using the setup Action and an exact CFGB release, then runs checksum-pinned
 lychee on the generated HTML. Internal link checks run on push/PR. Manual and
 weekly runs add advisory external-link availability reports with caching and
-retries. These checks do not imply that later migration/AI/Cloudflare deployment gates are implemented.
+retries. These checks do not cover Cloudflare deployment.
 The [Pages workflow](../.github/workflows/pages.yml) additionally checks the
 static build at the GitHub Pages project path before publishing it.
 

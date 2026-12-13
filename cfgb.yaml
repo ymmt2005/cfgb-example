@@ -22,10 +22,6 @@ home:
   latestPosts: 5
 search:
   provider: pagefind
-ai:
-  enabled: false
-  gateway: cloudflare
-  summary: {}
 deploy:
   productionBranch: main
 security:
