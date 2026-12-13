@@ -15,8 +15,8 @@ concurrency:
 
 env:
   SITE_URL: https://ymmt2005.github.io/cfgb-example/
-  # CFGB v0.8.2 with Node.js, npm, Git and the renderer's packages.
-  CFGB_IMAGE: ghcr.io/ymmt2005/cfgb:v0.8.2@sha256:160afba21efa293e9d8e2f5af54ad9d9e82cb8ff52774a842fe29e61f503635c
+  # CFGB v0.9.0 with Node.js, npm, Git and the renderer's packages.
+  CFGB_IMAGE: ghcr.io/ymmt2005/cfgb:v0.9.0@sha256:1d7eadbbb385a1d34f9fe73abc408673cfc1180ac405017477ab00df1f93368c
 
 jobs:
   build:
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: ymmt2005/cfgb
-          ref: v0.8.2
+          ref: v0.9.0
           path: cfgb-link-tools
           sparse-checkout: scripts
       - uses: aquaproj/aqua-installer@96a9bc20066c5bf5e275b41019cfc165b25f4e2e
