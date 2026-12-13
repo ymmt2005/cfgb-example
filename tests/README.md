@@ -31,19 +31,16 @@ the CFGB checkout with `CFGB_REQUIRE_SEARCH=1` after installing its pinned brows
 test dependencies and Chromium; see [CFGB's development guide](https://github.com/ymmt2005/cfgb/blob/main/docs/development.md).
 No production validator or test harness is implemented in this content repository.
 
-`ymmt2005/cfgb-action` requires an exact version, selects the runner asset and
-verifies its immutable release and GitHub release attestation before installing
-the CLI and registering it on PATH. Workflow
-`run` steps execute the selected CLI release against this corpus directly.
-Release-attestation/platform-selection/cache/PATH tests belong in `cfgb-action`; domain diagnostics and exit
-status remain CLI expectations here. See the [setup Action documentation](https://github.com/ymmt2005/cfgb-action#readme).
-The setup Action's CI exercises release verification and installation on native
-runners. This repository consumes that tested Action with an exact release pin.
+The workflows build with CFGB's container image, pinned by release tag and
+digest. CFGB's release workflow builds that image from the release's verified
+binaries and tests it on each platform; domain diagnostics and exit status
+remain CLI expectations here. See
+[building in a container](https://github.com/ymmt2005/cfgb/blob/main/docs/hosting.md#building-in-a-container).
 
 ## Executed link checks
 
 The repository's [Links workflow](../.github/workflows/links.yml) builds the
-current positive corpus using the setup Action and an exact CFGB release, then runs checksum-pinned
+current positive corpus with the CFGB container image, then runs checksum-pinned
 lychee on the generated HTML. Internal link checks run on push/PR. Manual and
 weekly runs add advisory external-link availability reports with caching and
 retries. These checks do not cover Cloudflare deployment.
