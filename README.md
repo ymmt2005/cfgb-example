@@ -56,8 +56,8 @@ content and rebuild to see changes.
 
 ## How this example is published
 
-The [Pages workflow](.github/workflows/pages.yml) installs a pinned CFGB release
-through [cfgb-action](https://github.com/ymmt2005/cfgb-action), builds with
+The [Pages workflow](.github/workflows/pages.yml) builds with a CFGB release's
+container image, pinned by digest, using
 `--force --static --base-url "$SITE_URL"`, checks generated links, and publishes
 `dist/site/` when `main` changes. Pull requests build and check links without
 publishing. The live example uses GitHub Pages.
@@ -71,9 +71,8 @@ origin in the Links workflow. Select **GitHub Actions** as the Pages source in
 repository settings.
 
 See [CFGB's documentation](https://github.com/ymmt2005/cfgb) for content syntax,
-CLI options and other hosting choices, and the
-[setup Action documentation](https://github.com/ymmt2005/cfgb-action/blob/main/docs/usage.md)
-for installation in workflows.
+CLI options and other hosting choices, including
+[building in a container](https://github.com/ymmt2005/cfgb/blob/main/docs/hosting.md#building-in-a-container).
 
 ## License
 
