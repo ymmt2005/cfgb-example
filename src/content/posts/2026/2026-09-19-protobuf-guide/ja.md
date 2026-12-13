@@ -5,7 +5,7 @@ publishedAt: '2026-09-19T13:12:40+09:00'
 topics:
 - protobuf
 - oss
-summary: Protocol Buffers のメッセージ、フィールド番号、型の参照を小さな例で確認します。スキーマの関係図と Go のコードを使い、変更時に確認したい互換性の観点を整理する、日本語と英語の対訳サンプルです。
+lead: Protocol Buffers のメッセージ、フィールド番号、型の参照を小さな例で確認します。スキーマの関係図と Go のコードを使い、変更時に確認したい互換性の観点を整理する、日本語と英語の対訳サンプルです。
 ogImage: ./assets/schema.svg
 aliases:
 - /ja/posts/old-protobuf-guide/

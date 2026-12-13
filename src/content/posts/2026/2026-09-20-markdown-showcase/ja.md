@@ -4,7 +4,7 @@ slug: markdown-showcase
 publishedAt: '2026-09-20T10:00:00+09:00'
 topics:
 - software-engineering
-summary: 表、注意書き、脚注、コードのファイル名と行強調、Mermaid の図を一つの記事で確認するサンプルです。画像や HTML、内部リンクも含め、明暗テーマと JavaScript 無効時の表示を見比べます。
+lead: 表、注意書き、脚注、コードのファイル名と行強調、Mermaid の図を一つの記事で確認するサンプルです。画像や HTML、内部リンクも含め、明暗テーマと JavaScript 無効時の表示を見比べます。
 ---
 ## コード
 

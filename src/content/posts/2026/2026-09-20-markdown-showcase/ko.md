@@ -4,7 +4,7 @@ slug: markdown-rendering-showcase
 publishedAt: '2026-09-21T10:00:00+09:00'
 topics:
 - software-engineering
-summary: 표, 알림, 각주, 코드 파일 이름과 줄 강조, Mermaid 다이어그램을 한 글에서 확인하는 예제입니다. 이미지, HTML, 내부 링크도 포함하므로 밝은 테마와 어두운 테마, JavaScript를 끈 상태의 표시를 비교할 수 있습니다.
+lead: 표, 알림, 각주, 코드 파일 이름과 줄 강조, Mermaid 다이어그램을 한 글에서 확인하는 예제입니다. 이미지, HTML, 내부 링크도 포함하므로 밝은 테마와 어두운 테마, JavaScript를 끈 상태의 표시를 비교할 수 있습니다.
 ---
 ## 코드
 

@@ -24,7 +24,7 @@ is not fixed. `expected: []` requires no results, including mismatched topic/yea
 filters and queries found only in another language. Positive cases also cover
 combined filters and articles from different publication years.
 
-The complete article-only index and result title, summary, publication timestamp,
+The complete article-only index and result title, lead, publication timestamp,
 locale, topics and archive year are compared with source metadata. Search requests
 and result navigation must retain a static host's URL prefix. Run the checks in
 the CFGB checkout with `CFGB_REQUIRE_SEARCH=1` after installing its pinned browser

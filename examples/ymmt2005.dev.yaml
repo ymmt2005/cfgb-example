@@ -20,7 +20,7 @@ search:
 ai:
   enabled: false
   gateway: cloudflare
-  summary: {}
+  lead: {}
 deploy:
   productionBranch: main
 security:

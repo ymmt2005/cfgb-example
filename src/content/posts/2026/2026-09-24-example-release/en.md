@@ -5,7 +5,7 @@ publishedAt: '2026-09-24T08:00:00+09:00'
 topics:
 - oss
 - ai
-summary: This fictional announcement introduces a bilingual content corpus for testing static publishing. It includes summaries, translation pairs, and migration fixtures, while keeping model evaluation separate from the published article content.
+lead: This fictional announcement introduces a bilingual content corpus for testing static publishing. It includes summaries, translation pairs, and migration fixtures, while keeping model evaluation separate from the published article content.
 ---
 ## Example corpus
 

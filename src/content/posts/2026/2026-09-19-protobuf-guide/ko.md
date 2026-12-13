@@ -5,7 +5,7 @@ publishedAt: '2026-09-20T09:00:00+09:00'
 topics:
 - protobuf
 - oss
-summary: 작은 Protocol Buffers 메시지에서 필드 번호를 확인하고 타입 참조를 따라갑니다. 이 다국어 예제는 공통 다이어그램을 사용해 스키마 변경 시 고려할 호환성 문제를 소개합니다.
+lead: 작은 Protocol Buffers 메시지에서 필드 번호를 확인하고 타입 참조를 따라갑니다. 이 다국어 예제는 공통 다이어그램을 사용해 스키마 변경 시 고려할 호환성 문제를 소개합니다.
 ogImage: ./assets/schema.svg
 ---
 ## 메시지부터 시작하기
