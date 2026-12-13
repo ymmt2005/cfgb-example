@@ -3,7 +3,7 @@
   "variants": {
     "en": {
       "lead": {
-        "sourceHash": "sha256:ecbb61af483579366a9e5129f13d5bfe3509e6684a596f1b2c4540f3f672be24",
+        "sourceHash": "sha256:01551c36242039e3923424e63b5a52c25937cea82a07592466a8cfb2e2ace314",
         "outputHash": "sha256:d5594b936df5fdeb0aff570e0d8bb61078fa0f95e5902448dbd550cd0dc7c53f",
         "provider": "fixture",
         "model": "deterministic-fixture-v1",

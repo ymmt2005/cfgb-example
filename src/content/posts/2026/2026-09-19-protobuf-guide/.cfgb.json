@@ -3,7 +3,7 @@
   "variants": {
     "ja": {
       "lead": {
-        "sourceHash": "sha256:77757d64dacf2dda44583c67a6facd20c8ea4bf7c782fb0ccb21de5ecdc0eeeb",
+        "sourceHash": "sha256:482b36db468a8e6516165053542d37a4cbaa3868941b34775e226aa9bc666c7f",
         "outputHash": "sha256:85d07251f9b532e9907a0ded5fe04f8630d78809d386e985ef898e713bdac9e3",
         "provider": "fixture",
         "model": "deterministic-fixture-v1",
