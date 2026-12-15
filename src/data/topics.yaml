@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/ymmt2005/cfgb/v0.13.0/schemas/topics.schema.json
 protobuf:
   ja: Protocol Buffers
   en: Protocol Buffers
