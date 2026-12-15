@@ -32,7 +32,6 @@ views. The sample articles are fictional and reusable.
 | [`src/assets/site.svg`](src/assets/site.svg) | Original branding image used by this site |
 | [`src/data/`](src/data/) | Topic definitions and cached link cards |
 | [`examples/ymmt2005.dev.yaml`](examples/ymmt2005.dev.yaml) | An alternative site configuration example |
-| [`tests/`](tests/README.md) | Acceptance data and developer notes, separate from published content |
 
 The example defaults to Japanese, uses `Asia/Tokyo` for archives, and enables
 site branding in `cfgb.yaml`. Its checked-in public URL is the placeholder
@@ -76,5 +75,5 @@ CLI options and other hosting choices, including
 
 ## License
 
-The documentation, sample articles, original assets and test fixtures are
+The documentation, sample articles and original assets are
 licensed under the [Apache License, Version 2.0](LICENSE).
