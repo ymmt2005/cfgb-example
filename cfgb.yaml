@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/ymmt2005/cfgb/v0.14.0/schemas/cfgb.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/ymmt2005/cfgb/v0.15.0/schemas/cfgb.schema.json
 schemaVersion: 1
 site:
   title: CFGB Example
